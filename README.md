@@ -14,6 +14,8 @@ A Firefox extension based on [PwnFox](https://github.com/yeswehack/PwnFox) with 
 - **PostMessage logger** — captures all `postMessage` events on the active tab
 - **Toolbox** — inject custom JavaScript on page load
 - Platform authentication (Identity Provider) per container/color
+- Proxy authentication per container/color
+- Option to save/import existing config
 
 ### New in PwnFox+
 - **Container labels** — assign a custom text label (e.g. `Admin`, `Victim`, `Attacker`) to any container color. The label is shown in the extension popup and renames the Firefox container identity so it appears next to the color circle in the URL bar.

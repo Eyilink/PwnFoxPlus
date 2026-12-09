@@ -13,6 +13,7 @@ A Firefox extension based on [PwnFox](https://github.com/yeswehack/PwnFox) with 
 - **Security header remover** — strips `Content-Security-Policy`, `X-XSS-Protection`, `X-Frame-Options`, and `X-Content-Type-Options` with one toggle
 - **PostMessage logger** — captures all `postMessage` events on the active tab
 - **Toolbox** — inject custom JavaScript on page load
+- Platform authentication (Identity Provider) per container/color
 
 ### New in PwnFox+
 - **Container labels** — assign a custom text label (e.g. `Admin`, `Victim`, `Attacker`) to any container color. The label is shown in the extension popup and renames the Firefox container identity so it appears next to the color circle in the URL bar.
